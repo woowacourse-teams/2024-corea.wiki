@@ -2,28 +2,24 @@
 
 ## 공통
 
-[프로젝트 설명](https://github.com/woowacourse-teams/2024-corea/wiki/%EC%83%88%EB%A1%9C%EC%9A%B4-%ED%8E%98%EC%9D%B4%EC%A7%80)
+[프로젝트 설명](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
 
-[유저 시나리오 & 기능 명세](https://github.com/woowacourse-teams/2024-corea/wiki/%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-&-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8-%EA%B3%B5%EC%9C%A0)
+[유저 시나리오 & 기능 명세](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-&-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 
-[팀의 문화/원칙]()
+[팀의 문화/원칙](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%8C%80%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%9B%90%EC%B9%99)
 
 ## 백엔드
 
-[개발 문서]()
+[개발 문서](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%B0%B1%EC%97%94%EB%93%9C%E2%80%90%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
-[기술 스택 선택 및 이유]()
+[기술 스택 선택 및 이유](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%B0%B1%EC%97%94%EB%93%9C%E2%80%90%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
 
 ## 프론트엔드
 
-[개발 문서]()
+[개발 문서](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
-[스타일링/상태관리 방법 선택 및 이유]()
+[스타일링/상태관리 방법 선택 및 이유](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
 
-[서비스 타겟 환경 및 브라우저 지원 범위]()
-
-## 소프트 스킬
-
-[유연성 강화 스터디]()
+[서비스 타겟 환경 및 브라우저 지원 범위](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%83%80%EA%B2%9F-%ED%99%98%EA%B2%BD-%EB%B0%8F-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80-%EC%A7%80%EC%9B%90-%EB%B2%94%EC%9C%84)
 
 
