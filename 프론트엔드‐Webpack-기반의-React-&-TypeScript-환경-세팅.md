@@ -57,6 +57,8 @@ module.exports = (env, argv) => {
 
 ```
 
+<br>
+
 ### tsconfig.json
 
 ``` json
@@ -89,6 +91,8 @@ module.exports = (env, argv) => {
 }
 
 ```
+
+<br>
 
 ### package.json
 
