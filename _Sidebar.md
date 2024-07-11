@@ -8,6 +8,8 @@
 
 [팀의 문화/원칙](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%8C%80%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%9B%90%EC%B9%99)
 
+[깃허브 컨벤션]()
+
 ## 백엔드
 
 [개발 문서](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%B0%B1%EC%97%94%EB%93%9C%E2%80%90%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
