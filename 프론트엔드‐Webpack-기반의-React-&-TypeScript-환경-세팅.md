@@ -61,7 +61,7 @@ module.exports = (env, argv) => {
 
 ### tsconfig.json
 
-``` js
+```js
 {
   "compilerOptions": {
     "lib": [
@@ -96,7 +96,7 @@ module.exports = (env, argv) => {
 
 ### package.json
 
-``` js
+```js
 "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
