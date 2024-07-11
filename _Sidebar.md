@@ -18,6 +18,8 @@
 
 ## 프론트엔드
 
+[Webpack 기반의 React & TypeScript 환경 세팅](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90Webpack-%EA%B8%B0%EB%B0%98%EC%9D%98-React-&-TypeScript-%ED%99%98%EA%B2%BD-%EC%84%B8%ED%8C%85)
+
 [개발 문서](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EA%B0%9C%EB%B0%9C-%EB%AC%B8%EC%84%9C)
 
 [스타일링/상태관리 방법 선택 및 이유](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A7%81-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC-%EB%B0%A9%EB%B2%95-%EC%84%A0%ED%83%9D-%EB%B0%8F-%EC%9D%B4%EC%9C%A0)
