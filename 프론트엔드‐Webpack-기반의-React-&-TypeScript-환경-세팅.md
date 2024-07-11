@@ -64,25 +64,25 @@ module.exports = (env, argv) => {
 ``` json
 {
   "compilerOptions": {
-    "target": "ESNext" /* Typescript 가 변환할 JavaScript의 ECMAScript 버전 */,
     "lib": [
       "DOM",
       "DOM.Iterable",
       "ESNext"
-    ] /* Document, window 등의 라이브러리 타입 추가 */,
-    "jsx": "react-jsx" /* react 의 jsx 사용하도록 설정 */,
-    "module": "ESNext" /* TypeScript 컴파일러가 생성하는 JavaScript 모듈 코드의 형식 */,
-    "moduleResolution": "Node" /* 패키지를 node_modules 에서 찾도록 설정 */,
-    "baseUrl": "./" /* 기준이 되는 디렉토리 */,
-    "resolveJsonModule": true /* json 파일을 모듈로 가져올 수 있다 */,
-    "allowJs": false /* 자바스크립트를 허용할지 여부 */,
-    "noEmit": true /* 컴파일 결과 파일을 생성하지 않도록 설정 */,
-    "esModuleInterop": true /* ESM, CJS 모듈 호환 여부 */,
+    ]                                        /* Document, window 등의 라이브러리 타입 추가 */,
+    "target": "ESNext"                       /* Typescript 가 변환할 JavaScript의 ECMAScript 버전 */,
+    "jsx": "react-jsx"                       /* react 의 jsx 사용하도록 설정 */,
+    "module": "ESNext"                       /* TypeScript 컴파일러가 생성하는 JavaScript 모듈 코드의 형식 */,
+    "moduleResolution": "Node"               /* 패키지를 node_modules 에서 찾도록 설정 */,
+    "baseUrl": "./"                          /* 기준이 되는 디렉토리 */,
+    "resolveJsonModule": true                /* json 파일을 모듈로 가져올 수 있다 */,
+    "allowJs": false                         /* 자바스크립트를 허용할지 여부 */,
+    "noEmit": true                           /* 컴파일 결과 파일을 생성하지 않도록 설정 */,
+    "esModuleInterop": true                  /* ESM, CJS 모듈 호환 여부 */,
     "forceConsistentCasingInFileNames": true /* import 시 파일 이름 대소문자 구분 여부 */,
 
-    "strict": true /* Enable all strict type-checking options. */,
-    "noFallthroughCasesInSwitch": true /* switch case 문에서 case 별 break 넣지 않으면 에러 발생 여부  */,
-    "skipLibCheck": true /* d.ts 파일을 무시할지 여부 */,
+    "strict": true                           /* Enable all strict type-checking options. */,
+    "noFallthroughCasesInSwitch": true       /* switch case 문에서 case 별 break 넣지 않으면 에러 발생 여부  */,
+    "skipLibCheck": true                     /* d.ts 파일을 무시할지 여부 */,
     "paths": {
       "@/*": ["src/*"]
     }
