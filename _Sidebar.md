@@ -1,4 +1,4 @@
-# Corea
+# CoReA
 
 ## 공통
 
