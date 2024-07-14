@@ -76,7 +76,6 @@ module.exports = (env, argv) => {
     "baseUrl": "./"                          /* 기준이 되는 디렉토리 */,
     "resolveJsonModule": true                /* json 파일을 모듈로 가져올 수 있다 */,
     "allowJs": false                         /* 자바스크립트를 허용할지 여부 */,
-    "noEmit": true                           /* 컴파일 결과 파일을 생성하지 않도록 설정 */,
     "esModuleInterop": true                  /* ESM, CJS 모듈 호환 여부 */,
     "forceConsistentCasingInFileNames": true /* import 시 파일 이름 대소문자 구분 여부 */,
 
