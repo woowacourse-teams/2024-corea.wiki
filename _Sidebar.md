@@ -10,6 +10,8 @@
 
 [깃허브 컨벤션](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+[깃허브 프로젝트 세팅](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+
 <br>
 
 ## 백엔드
