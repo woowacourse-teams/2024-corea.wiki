@@ -35,3 +35,5 @@
 <br>
 
 ## 2차 스프린트
+
+[도메인 & ERD](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-&-ERD)
