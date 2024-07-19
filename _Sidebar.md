@@ -1,16 +1,21 @@
 # CoReA
 
-## 공통
-
 [프로젝트 설명](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
 
 [유저 시나리오 & 기능 명세](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%EC%9C%A0%EC%A0%80-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4-&-%EA%B8%B0%EB%8A%A5-%EB%AA%85%EC%84%B8)
 
 [팀의 문화/원칙](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%8C%80%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%9B%90%EC%B9%99)
 
+<br>
+
+## 공통
+
 [깃허브 컨벤션](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%EA%B9%83%ED%97%88%EB%B8%8C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+[깃허브 브랜치 전략] ()
+
 [깃허브 프로젝트 세팅](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
+
 
 <br>
 
