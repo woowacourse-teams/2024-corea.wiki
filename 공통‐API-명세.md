@@ -1,6 +1,8 @@
 # API 명세서
 최종 수정: 2024-07-23
 
+<br>
+
 ## 목차
 
 1. [유저가 참여 중인 방 리스트](#유저가-참여-중인-방-리스트-API)
@@ -11,6 +13,8 @@
 6. [리뷰어 조회 API](#리뷰어-조회-API)
 7. [리뷰어 조회 API](#리뷰이-조회-API)
 8. [리뷰 완료 API](#리뷰-완료-API)
+
+<br>
 
 ## 유저가 참여 중인 방 리스트 API
 
@@ -29,7 +33,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
