@@ -16,6 +16,8 @@
 
 [깃허브 프로젝트 세팅](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B9%83%ED%97%88%EB%B8%8C-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
 
+[API 명세서](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90API-%EB%AA%85%EC%84%B8)
+
 
 <br>
 
