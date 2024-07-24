@@ -1,3 +1,15 @@
+# 목차
+
+1. [개요](#개요)
+2. [백엔드 CI 흐름](#백엔드-CI-흐름)
+3. [프론트엔드 CI 흐름](#프론트엔드-CI-흐름)
+4. [CD 흐름](#CD-흐름)
+
+# 개요
+
+![CD_diagram_team_corea_draft](https://github.com/user-attachments/assets/7db666e1-f3a6-4668-9b71-376d98f74741)
+
+
 # 백엔드 CI 흐름
 
 Github Actions 를 사용하여 지속적 통합을 수행한다.
@@ -74,3 +86,7 @@ jobs:
         with:
           report_paths: '**/build/test-results/test/TEST-*.xml'
 ```
+
+# 프론트엔드 CI 흐름
+
+# CD 흐름
