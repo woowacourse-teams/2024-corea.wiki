@@ -41,44 +41,46 @@ header{
 
 ```
 {
-	"rooms": [
-		{
-			id: 1,
-		  title: "자바 레이싱 카 - TDD",
+"roomInfo": [
+	{
+	    id: 1,
+	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    author: "김코딩",
+	    matchingSize: 3,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 15,
-	    limitedParticipants: 20,
+	    currentParticipantSize: 15,
+	    maximumParticipantSize: 20,
+	    manager: "김코딩",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
 	    isClosed: false
-	  },
-	  {
-		  id: 2,
-		  title: "자바 레이싱 카 - MVC",
+	 },
+         {
+	    id: 2,
+	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    author: "최거짓",
+	    matchingSize: 4,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 4,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 17,
-	    limitedParticipants: 30,
+	    currentParticipantSize: 17,
+	    maximumParticipantSize: 30,
+	    manager: "최거짓",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
-		  isParticipated: true,
+	    isParticipated: true,
 	    isClosed: false
 	  }
 	]
 }
 ```
+
+<br>
 
 ## 모집 중인 방 리스트 API
 
@@ -99,7 +101,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -107,45 +109,47 @@ header{
 
 ```
 {
-	"rooms": [
-		{
-			id: 1,
-		  title: "자바 레이싱 카 - TDD",
+"roomInfo": [
+	{
+	    id: 1,
+	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    author: "김코딩",
+	    matchingSize: 3,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 15,
-	    limitedParticipants: 20,
+	    currentParticipantSize: 15,
+	    maximumParticipantSize: 20,
+	    manager: "김코딩",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
 	    isClosed: false
-	  },
-	  {
-		  id: 2,
-		  title: "자바 레이싱 카 - MVC",
+	 },
+         {
+	    id: 2,
+	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    author: "최거짓",
+	    matchingSize: 4,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 4,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 17,
-	    limitedParticipants: 30,
+	    currentParticipantSize: 17,
+	    maximumParticipantSize: 30,
+	    manager: "최거짓",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
-		  isParticipated: true,
+	    isParticipated: �false,
 	    isClosed: false
 	  }
-	],
-"isLastPage": false
+	]
+    "isLastPage": false
 }
 ```
+
+<br>
 
 ## 모집 완료된 방 리스트 API
 
@@ -166,7 +170,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -174,45 +178,47 @@ header{
 
 ```java
 {
-	"rooms": [
-		{
-			id: 1,
-		  title: "자바 레이싱 카 - TDD",
+"roomInfo": [
+	{
+	    id: 1,
+	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    author: "김코딩",
+	    matchingSize: 3,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 15,
-	    limitedParticipants: 20,
+	    currentParticipantSize: 15,
+	    maximumParticipantSize: 20,
+	    manager: "김코딩",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
 	    isClosed: false
-	  },
-	  {
-		  id: 2,
-		  title: "자바 레이싱 카 - MVC",
+	 },
+         {
+	    id: 2,
+	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    author: "최거짓",
+	    matchingSize: 4,
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    matchingSize: 4,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipants: 17,
-	    limitedParticipants: 30,
+	    currentParticipantSize: 17,
+	    maximumParticipantSize: 30,
+	    manager: "최거짓",
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
-		  isParticipated: true,
+	    isParticipated: �false,
 	    isClosed: false
 	  }
-	],
-"isLastPage": false
+	]
+    "isLastPage": false
 }
 ```
+
+<br>
 
 ## 특정 방 참여 신청 API
 
@@ -231,7 +237,7 @@ method: POST
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -240,6 +246,8 @@ header{
 ```java
 X
 ```
+
+<br>
 
 ## 방 상세 정보 API
 
@@ -258,7 +266,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -266,25 +274,27 @@ header{
 
 ```java
 {
-	"roomResponse": {
-		id: 2,
-		title: "자바 레이싱 카 - MVC",
-		content: "MVC 패턴을 아시나요?",
-		matchingSize: 4,
-		repositoryLink: "https://github.com/example/java-racingcar",
-		thumbnailLink:
-			"https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-		keywords: ["TDD", "클린코드", "자바"],
-	  currentParticipantSize: 17,
-	  maximumParticipantSize: 30,
-	  manager: "최거짓",
-	  recruitmentDeadline: "2024-07-30T15:00",
-	  reviewDeadline: "2024-08-10T23:59",
-	  isParticipated: true,
-	  isClosed: false
-	}
+"roomInfo": {
+	    id: 1,
+	    title: "자바 레이싱 카 - TDD",
+	    content: "TDD를 배우고 싶은 자 나에게로",
+	    matchingSize: 3,
+	    repositoryLink: "https://github.com/example/java-racingcar",
+	    thumbnailLink:
+	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+	    keywords: ["TDD", "클린코드", "자바"],
+	    currentParticipantSize: 15,
+	    maximumParticipantSize: 20,
+	    manager: "김코딩",
+	    recruitmentDeadline: "2024-07-30T15:00",
+	    reviewDeadline: "2024-08-10T23:59",
+	    isParticipated: true,
+	    isClosed: false
+	 }
 }
 ```
+
+<br>
 
 ## 리뷰어 조회 API
 
@@ -303,7 +313,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -311,28 +321,30 @@ header{
 
 ```java
 {
-	  "matchResultResponses": [
-			{
-				"userId" : 1,
-				"username" : "youngsu5582",
-				"link" : "https://github.com/youngsu5582/java-racing/comment/4",
-				"isReviewed" : "COMPLETE"
-			}, 
-			{
-				"userId" : 2,
-				"username" : "youngsu5583",
-				"link" : "https://github.com/youngsu5582/java-racing/pull/4",
-				"isReviewed" : "INCOMPLETE"
-			},
-			{
-				"userId" : 3,
-				"username" : "youngsu5584",
-				"link" : "https://github.com/youngsu5582/java-racing/pull/4",
-				"isReviewed" : "INCOMPLETE"
-			}
+    "reviewInfo": [
+	{
+	    "userId" : 1,
+	    "username" : "youngsu5582",
+	    "link" : "https://github.com/youngsu5582/java-racing/comment/4",
+	     "isReviewed" : true
+	}, 
+	{
+	    "userId" : 2,
+	    "username" : "youngsu5583",
+	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
+	    "isReviewed" : false
+	},
+	{
+	    "userId" : 3,
+	    "username" : "youngsu5584",
+	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
+	    "isReviewed" : false
+	}
     ]
 }
 ```
+
+<br>
 
 ## 리뷰이 조회 API
 
@@ -351,7 +363,7 @@ method: GET
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 ```
 
@@ -359,28 +371,30 @@ header{
 
 ```java
 {
-	  "matchResultResponses": [
-			{
-				"userId" : 1,
-				"username" : "youngsu5582",
-				"link" : "https://github.com/youngsu5582/java-racing/pull/7",
-				"isReviewed" : "COMPLETE"
-			}, 
-			{
-				"userId" : 2,
-				"username" : "youngsu5583",
-				"link" : "https://github.com/youngsu5583/java-racing/pull/12",
-				"isReviewed" : "INCOMPLETE"
-			},
-			{
-				"userId" : 3,
-				"username" : "youngsu5584",
-				"link" : "https://github.com/youngsu5584/java-racing/pull/23",
-				"isReviewed" : "INCOMEPLETE"
-			}
+    "reviewInfo": [
+	{
+	    "userId" : 1,
+	    "username" : "youngsu5582",
+	    "link" : "https://github.com/youngsu5582/java-racing/pull/7",
+	     "isReviewed" : true
+	}, 
+	{
+	    "userId" : 2,
+	    "username" : "youngsu5583",
+	    "link" : "https://github.com/youngsu5582/java-racing/pull/12",
+	    "isReviewed" : false
+	},
+	{
+	    "userId" : 3,
+	    "username" : "youngsu5584",
+	    "link" : "https://github.com/youngsu5582/java-racing/pull/23",
+	    "isReviewed" : false
+	}
     ]
 }
 ```
+
+<br>
 
 ## 리뷰 완료 API
 
@@ -392,19 +406,19 @@ header{
 
 ```
 url : localhost:8080/review/complete
-	method: POST
+method: POST
 ```
 
 - 입력값
 
 ```java
 header{
-	Authorization: "me@email.com"
+    Authorization: "me@email.com"
 }
 
 body{
-	roomId: 1,
-	revieweeId: 5
+    roomId: 1,
+    revieweeId: 5
 }
 ```
 
