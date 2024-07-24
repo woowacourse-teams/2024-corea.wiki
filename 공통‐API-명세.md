@@ -1,5 +1,15 @@
 # API 명세서
-최종 수정: 2024-07-24
+_**최종 수정: 2024-07-24**_
+
+- 기존의 방 관련 리스트 API들의 DTO 네이밍이 `roomInfo` -> `rooms`로 수정되었습니다.
+- 기존의 방 상세정보 API의 DTO 네이밍이 `roomInfo` -> `roomResponse`로 수정되었습니다.
+- 기존의 방 관련(리스트, 상세 정보) API들의 DTO 필드 `currentParticipantSize`의 네이밍이 `currentParticipants`로 수정되었습니다.
+- 기존의 방 관련(리스트, 상세 정보) API들의 DTO 필드 `limitedParticipantSize`의 네이밍이 `limitedParticipants`로 수정되었습니다.
+
+<br>
+
+- 기존의 리뷰어/리뷰이 API의 DTO 네이밍이 `reviewInfo` -> `matchResultResponses`로 수정되었습니다.
+- 기존의 리뷰어/리뷰이 API의 DTO 필드`isReviewed`의 타입이 `boolean` -> `enum status(STRING)`로 관리됩니다.
 
 <br>
 
@@ -41,19 +51,19 @@ header {
 
 ```
 {
-"roomInfo": [
+"rooms": [
 	{
 	    id: 1,
 	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    matchingSize: 3,
+	    manager: "김코딩",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+            matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 15,
-	    maximumParticipantSize: 20,
-	    manager: "김코딩",
+	    currentParticipants: 15,
+	    maximumParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -63,14 +73,14 @@ header {
 	    id: 2,
 	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    matchingSize: 4,
+            manager: "최거짓",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 17,
-	    maximumParticipantSize: 30,
-	    manager: "최거짓",
+	    matchingSize: 4,
+            keywords: ["TDD", "클린코드", "자바"],
+	    currentParticipants: 17,
+	    maximumParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -109,19 +119,19 @@ header {
 
 ```
 {
-"roomInfo": [
+"rooms": [
 	{
 	    id: 1,
 	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    matchingSize: 3,
+	    manager: "김코딩",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+            matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 15,
-	    maximumParticipantSize: 20,
-	    manager: "김코딩",
+	    currentParticipants: 15,
+	    maximumParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -131,17 +141,17 @@ header {
 	    id: 2,
 	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    matchingSize: 4,
+            manager: "최거짓",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 17,
-	    maximumParticipantSize: 30,
-	    manager: "최거짓",
+	    matchingSize: 4,
+            keywords: ["TDD", "클린코드", "자바"],
+	    currentParticipants: 17,
+	    maximumParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
-	    isParticipated: �false,
+	    isParticipated: true,
 	    isClosed: false
 	  }
 	]
@@ -178,19 +188,19 @@ header {
 
 ```java
 {
-"roomInfo": [
+"rooms": [
 	{
 	    id: 1,
 	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    matchingSize: 3,
+	    manager: "김코딩",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+            matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 15,
-	    maximumParticipantSize: 20,
-	    manager: "김코딩",
+	    currentParticipants: 15,
+	    maximumParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -200,17 +210,17 @@ header {
 	    id: 2,
 	    title: "자바 레이싱 카 - MVC",
 	    content: "MVC 패턴을 아시나요?",
-	    matchingSize: 4,
+            manager: "최거짓",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrt/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
-	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 17,
-	    maximumParticipantSize: 30,
-	    manager: "최거짓",
+	    matchingSize: 4,
+            keywords: ["TDD", "클린코드", "자바"],
+	    currentParticipants: 17,
+	    maximumParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
-	    isParticipated: �false,
+	    isParticipated: true,
 	    isClosed: false
 	  }
 	]
@@ -274,18 +284,18 @@ header {
 
 ```java
 {
-"roomInfo": {
+"roomResponse": {
 	    id: 1,
 	    title: "자바 레이싱 카 - TDD",
 	    content: "TDD를 배우고 싶은 자 나에게로",
-	    matchingSize: 3,
+	    manager: "김코딩",
 	    repositoryLink: "https://github.com/example/java-racingcar",
 	    thumbnailLink:
 	      "https://gongu.copyright.or.kr/gongu/wrtㅓ/cmmn/wrtFileImageView.do?wrtSn=13301655&filePath=L2Rpc2sxL25ld2RhdGEvMjAyMS8yMS9DTFMxMDAwNC8xMzMwMTY1NV9XUlRfMjFfQ0xTMTAwMDRfMjAyMTEyMTNfMQ==&thumbAt=Y&thumbSe=b_tbumb&wrtTy=10004",
+            matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
-	    currentParticipantSize: 15,
-	    maximumParticipantSize: 20,
-	    manager: "김코딩",
+	    currentParticipants: 15,
+	    maximumParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -321,24 +331,24 @@ header {
 
 ```java
 {
-    "reviewInfo": [
+    "matchResultResponses": [
 	{
 	    "userId" : 1,
 	    "username" : "youngsu5582",
 	    "link" : "https://github.com/youngsu5582/java-racing/comment/4",
-	     "isReviewed" : true
+	     "isReviewed" : "COMPLETE"
 	}, 
 	{
 	    "userId" : 2,
 	    "username" : "youngsu5583",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
-	    "isReviewed" : false
+	    "isReviewed" : "INCOMPLETE"
 	},
 	{
 	    "userId" : 3,
 	    "username" : "youngsu5584",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
-	    "isReviewed" : false
+	    "isReviewed" : "INCOMPLETE"
 	}
     ]
 }
@@ -371,24 +381,23 @@ header {
 
 ```java
 {
-    "reviewInfo": [
+    "matchResultResponses": [
 	{
 	    "userId" : 1,
 	    "username" : "youngsu5582",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/7",
-	     "isReviewed" : true
+	     "isReviewed" : "COMPLETE"
 	}, 
 	{
 	    "userId" : 2,
 	    "username" : "youngsu5583",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/12",
-	    "isReviewed" : false
-	},
+	    "isReviewed" : "INCOMPLETE"
 	{
 	    "userId" : 3,
 	    "username" : "youngsu5584",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/23",
-	    "isReviewed" : false
+	    "isReviewed" : "INCOMPLETE"
 	}
     ]
 }
