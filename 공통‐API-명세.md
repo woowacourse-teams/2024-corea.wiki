@@ -1,5 +1,5 @@
 # API 명세서
-최종 수정: 2024-07-23
+최종 수정: 2024-07-24
 
 <br>
 
@@ -32,7 +32,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -100,7 +100,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -169,7 +169,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -236,7 +236,7 @@ method: POST
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -265,7 +265,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -312,7 +312,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -362,7 +362,7 @@ method: GET
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 ```
@@ -412,7 +412,7 @@ method: POST
 - 입력값
 
 ```java
-header{
+header {
     Authorization: "me@email.com"
 }
 
