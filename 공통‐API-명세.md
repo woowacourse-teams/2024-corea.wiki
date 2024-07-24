@@ -4,7 +4,7 @@ _**최종 수정: 2024-07-24**_
 - 기존의 방 관련 리스트 API들의 DTO 네이밍이 `roomInfo` -> `rooms`로 수정되었습니다.
 - 기존의 방 상세정보 API의 DTO 네이밍이 `roomInfo` -> `roomResponse`로 수정되었습니다.
 - 기존의 방 관련(리스트, 상세 정보) API들의 DTO 필드 `currentParticipantSize`의 네이밍이 `currentParticipants`로 수정되었습니다.
-- 기존의 방 관련(리스트, 상세 정보) API들의 DTO 필드 `limitedParticipantSize`의 네이밍이 `limitedParticipants`로 수정되었습니다.
+- 기존의 방 관련(리스트, 상세 정보) API들의 DTO 필드 `maximumParticipantSize`의 네이밍이 `limitedParticipants`로 수정되었습니다.
 
 <br>
 
@@ -63,7 +63,7 @@ header {
             matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 15,
-	    maximumParticipants: 20,
+	    limitedParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -80,7 +80,7 @@ header {
 	    matchingSize: 4,
             keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 17,
-	    maximumParticipants: 30,
+	    limitedParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -131,7 +131,7 @@ header {
             matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 15,
-	    maximumParticipants: 20,
+	    limitedParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -148,7 +148,7 @@ header {
 	    matchingSize: 4,
             keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 17,
-	    maximumParticipants: 30,
+	    limitedParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -200,7 +200,7 @@ header {
             matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 15,
-	    maximumParticipants: 20,
+	    limitedParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -217,7 +217,7 @@ header {
 	    matchingSize: 4,
             keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 17,
-	    maximumParticipants: 30,
+	    limitedParticipants: 30,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
@@ -295,7 +295,7 @@ header {
             matchingSize: 3,
 	    keywords: ["TDD", "클린코드", "자바"],
 	    currentParticipants: 15,
-	    maximumParticipants: 20,
+	    limitedParticipants: 20,
 	    recruitmentDeadline: "2024-07-30T15:00",
 	    reviewDeadline: "2024-08-10T23:59",
 	    isParticipated: true,
