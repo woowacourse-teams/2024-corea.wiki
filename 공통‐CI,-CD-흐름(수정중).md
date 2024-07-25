@@ -10,6 +10,8 @@
 
 ## 개요
 
+<br>
+
 <p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7></p>
 
 <br>
@@ -99,8 +101,6 @@ jobs:
 
 ## 프론트엔드 CI 흐름
 
-<br>
-
 ### CI 과정
 
 1. `develop` 브랜치에서 `frontend` 및 하위 경로에 대한 pull request 가 열렸을 때 동작한다.
@@ -161,8 +161,6 @@ jobs:
 <br>
 
 ## 백엔드 CD 흐름
-
-<br>
 
 ### CD 과정
 
