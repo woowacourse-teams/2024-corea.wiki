@@ -40,8 +40,6 @@
 
 [테스트 전략](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 
-[배포 환경 구축](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EB%B0%B0%ED%8F%AC-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
-
 <br>
 
 ## 2차 스프린트
