@@ -153,8 +153,8 @@ header {
 	    isParticipated: true,
 	    isClosed: false
 	  }
-	]
-    "isLastPage": false
+	],
+	"isLastPage": false
 }
 ```
 
@@ -222,8 +222,8 @@ header {
 	    isParticipated: true,
 	    isClosed: false
 	  }
-	]
-    "isLastPage": false
+	],
+	"isLastPage": false
 }
 ```
 
