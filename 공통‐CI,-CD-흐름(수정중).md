@@ -6,6 +6,8 @@
 4. [백엔드 CD 흐름](#백엔드-CD-흐름)
 5. [프론트엔드 CD 흐름](#프론트엔드-CD-흐름)
 
+<br>
+
 # 개요
 
 ![CI_CD_diagram_team_corea](https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7)
@@ -16,6 +18,8 @@
 Github Actions 를 사용하여 지속적 통합을 수행한다.
 
 다른 CI 도구들과 달리 깃허브에서 제공하는 서버를 통해 관리되고, 깃허브를 이용하여 형상 관리를 하기 때문에 접근성이 용이하여 선택했다.
+
+<br>
 
 ## CI 과정
 
