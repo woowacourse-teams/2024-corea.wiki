@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7 width="50%" height="50%"></p>
+<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7 width="70%" height="70%"></p>
 
 <br>
 
