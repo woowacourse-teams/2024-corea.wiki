@@ -49,3 +49,5 @@
 [도메인 & ERD](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-&-ERD)
 
 [API 명세서](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90API-%EB%AA%85%EC%84%B8)
+
+[3차 스프린트 기능 목록](https://github.com/woowacourse-teams/2024-corea/wiki/3%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%95%B5%EC%8B%AC-%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
