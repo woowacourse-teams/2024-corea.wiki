@@ -169,6 +169,53 @@ jobs:
 ```
 <br>
 
+### 스토리북 배포 자동화 구성
+```
+name: Frontend Storybook Deploy
+on:
+  pull_request:
+    branches:
+      - 'develop'
+    paths: ['frontend/**/*.stories.ts', 'frontend/**/*.stories.tsx']
+
+defaults:
+  run:
+    working-directory: frontend
+
+jobs:
+  chromatic:
+    timeout-minutes: 10
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [20.x]
+
+    steps:
+      # 해당 저장소의 코드를 가져온다
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # 노드 설치
+      - name: Install Nodejs
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+
+      - name: Install dependencies
+        run: npm ci
+
+      # 스토리북 배포
+      - name: Run Chromatic
+        uses: chromaui/action@latest
+        with:
+          workingDir: frontend
+          projectToken: ${{ secrets.STORY_BOOK_TOKEN }}
+```
+storybook 코드 변경 시 자동으로 배포를 하여 리뷰 시 최신 스토리북을 보며 컴포넌트 단위로 확인
+
 ## 백엔드 CD 흐름
 
 ### CD 과정
