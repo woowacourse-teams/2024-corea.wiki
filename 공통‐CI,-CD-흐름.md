@@ -18,19 +18,24 @@
 
 ## 백엔드 CI 흐름
 
-Github Actions 를 사용하여 지속적 통합을 수행한다.
+`Github Actions`를 사용하여 지속적 통합(CI)을 수행한다.
 
-다른 CI 도구들과 달리 깃허브에서 제공하는 서버를 통해 관리되고, 깃허브를 이용하여 형상 관리를 하기 때문에 접근성이 용이하여 선택했다.
+- 다른 CI 도구들과 달리 깃허브에서 제공하는 자체 서버를 통해 관리 <br>
+- 우리의 코드는 깃허브로 형상 관리를 진행하기 때문에 위와 같은 방식에서 접근성의 이점을 취할 수 있다고 생각하여 선택
 
 <br>
 
 ### CI 과정
 
-1. `develop` 브랜치에서 `backend` 및 하위 경로에 대한 pull request 가 열렸을 때 동작한다.
-   * 해당 pull request 의 상태가 `opened`, `synchronize`, `reopened` 일 때 동작한다.
-2. 최신 상태의 코드를 가져온다.
-3. 필요한 자바 버전과 gradle 패키지를 가져온다.
-4. gradle 테스트를 수행하고 결과를 반환한다.
+1. `develop` 브랜치 중 `backend` 패키지 하위 경로에 해당하는 pull request 가 열렸을 때 동작한다.
+
+   * 동작하는 pull request 상태
+      - `opened`
+      - `synchronize`
+      - `reopened`
+2. 해당 저장소의 코드를 가져온다.
+3. 필요한 자바 버전(17)과 gradle 패키지를 설치하고 필요한 권한을 부여한다.
+4. gradle 테스트를 수행하고 결과를 게시한다.
 
 <br>
 
@@ -103,11 +108,15 @@ jobs:
 
 ### CI 과정
 
-1. `develop` 브랜치에서 `frontend` 및 하위 경로에 대한 pull request 가 열렸을 때 동작한다.
-   * 해당 pull request 의 상태가 `opened`, `synchronize`, `reopened` 일 때 동작한다.
-2. 최신 상태의 코드를 가져온다.
-3. 필요한 Node.js 버전과 패키지를 가져온다.
-4. npm 테스트를 수행하고 결과를 반환한다.
+1. `develop` 브랜치 중 `backend` 패키지 하위 경로에 해당하는 pull request 가 열렸을 때 동작한다.
+
+   * 동작하는 pull request 상태
+      - `opened`
+      - `synchronize`
+      - `reopened`
+2. 해당 저장소의 코드를 가져온다.
+3. 필요한 Node.js 버전(20.x)과 패키지를 설치한다.
+4. npm 테스트를 수행한다.
 
 <br>
 
@@ -168,9 +177,9 @@ jobs:
     * 현재 `be_deploy` 브랜치에서 임시 동작한다.
 2. Github 에서 발생한 Hook 을 AWS CodePipeline 이 감지한다.
 3. AWS CodeBuild 를 통해 해당 브랜치에 push 된 최신 코드를 빌드한다.
-4. 빌드된 파일들을 AWS S3 에 보관한다.
-5. AWS CodePipeline 이 이를 감지해 AWS CodeDeploy 를 호출한다.
-6. AWS CodeDeploy 에 의해 AWS EC2 로 빌드된 파일이 옮겨 배포된다.
+4. 빌드된 파일들을 AWS S3 에 저장한다.
+5. AWS CodePipeline 해당 작업을 감지하고 AWS CodeDeploy 를 호출한다.
+6. AWS CodeDeploy 에 의해 AWS EC2 로 빌드 파일이 이동하고, 배포된다.
 
 <br>
 
@@ -182,6 +191,6 @@ jobs:
     * 현재 `test_deploy` 브랜치에서 임시 동작한다.
 2. Github 에서 발생한 Hook 을 AWS CodePipeline 이 감지한다.
 3. AWS CodeBuild 를 통해 해당 브랜치에 push 된 최신 코드를 빌드한다.
-4. 빌드된 파일들을 AWS S3 에 보관한다.
-5. 빌드된 파일을 cloudfront 에 연결되어 있는 S3 버킷으로 옮겨준다.
-6. AWS Lambda 를 통해 cloudfront 에 invalid cache 를 적용한다.
+4. 빌드된 파일들을 AWS S3 에 저장한다.
+5. 빌드된 파일을 cloudfront 에 연결되어 있는 S3 버킷으로 이동시킨다.
+6. AWS Lambda 를 호출하여 cloudfront 에 invalid cache 를 적용한다.
