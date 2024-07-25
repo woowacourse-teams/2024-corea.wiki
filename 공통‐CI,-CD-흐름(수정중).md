@@ -1,4 +1,4 @@
-# 목차
+## 목차
 
 1. [개요](#개요)
 2. [백엔드 CI 흐름](#백엔드-CI-흐름)
@@ -8,12 +8,13 @@
 
 <br>
 
-# 개요
+## 개요
 
-![CI_CD_diagram_team_corea](https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7)
+<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7></p>
 
+<br>
 
-# 백엔드 CI 흐름
+## 백엔드 CI 흐름
 
 Github Actions 를 사용하여 지속적 통합을 수행한다.
 
@@ -21,7 +22,7 @@ Github Actions 를 사용하여 지속적 통합을 수행한다.
 
 <br>
 
-## CI 과정
+### CI 과정
 
 1. `develop` 브랜치에서 `backend` 및 하위 경로에 대한 pull request 가 열렸을 때 동작한다.
    * 해당 pull request 의 상태가 `opened`, `synchronize`, `reopened` 일 때 동작한다.
@@ -29,7 +30,9 @@ Github Actions 를 사용하여 지속적 통합을 수행한다.
 3. 필요한 자바 버전과 gradle 패키지를 가져온다.
 4. gradle 테스트를 수행하고 결과를 반환한다.
 
-## CI 설정
+<br>
+
+### CI 설정
 
 ```yml
 # .github/workflows/backend-ci.yml
@@ -92,9 +95,13 @@ jobs:
           report_paths: '**/build/test-results/test/TEST-*.xml'
 ```
 
-# 프론트엔드 CI 흐름
+<br>
 
-## CI 과정
+## 프론트엔드 CI 흐름
+
+<br>
+
+### CI 과정
 
 1. `develop` 브랜치에서 `frontend` 및 하위 경로에 대한 pull request 가 열렸을 때 동작한다.
    * 해당 pull request 의 상태가 `opened`, `synchronize`, `reopened` 일 때 동작한다.
@@ -102,7 +109,9 @@ jobs:
 3. 필요한 Node.js 버전과 패키지를 가져온다.
 4. npm 테스트를 수행하고 결과를 반환한다.
 
-## CI 설정
+<br>
+
+### CI 설정
 
 ```
 name: Frontend CI
@@ -149,10 +158,13 @@ jobs:
       - name: Run tests
         run: npm test
 ```
+<br>
 
-# 백엔드 CD 흐름
+## 백엔드 CD 흐름
 
-## CD 과정
+<br>
+
+### CD 과정
 
 1. `Main` 브랜치에 push 되었을 때 동작한다.
     * 현재 `be_deploy` 브랜치에서 임시 동작한다.
@@ -162,9 +174,11 @@ jobs:
 5. AWS CodePipeline 이 이를 감지해 AWS CodeDeploy 를 호출한다.
 6. AWS CodeDeploy 에 의해 AWS EC2 로 빌드된 파일이 옮겨 배포된다.
 
-# 프론트엔드 CD 흐름
+<br>
 
-## CD 과정
+## 프론트엔드 CD 흐름
+
+### CD 과정
 
 1. `Main` 브랜치에 push 되었을 때 동작한다.
     * 현재 `test_deploy` 브랜치에서 임시 동작한다.
