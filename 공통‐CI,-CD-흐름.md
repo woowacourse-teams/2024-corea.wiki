@@ -108,7 +108,7 @@ jobs:
 
 ### CI 과정
 
-1. `develop` 브랜치 중 `backend` 패키지 하위 경로에 해당하는 pull request 가 열렸을 때 동작한다.
+1. `develop` 브랜치 중 `frontend` 패키지 하위 경로에 해당하는 pull request 가 열렸을 때 동작한다.
 
    * 동작하는 pull request 상태
       - `opened`
