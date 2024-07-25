@@ -1,5 +1,5 @@
 # API 명세서
-_**최종 수정: 2024-07-24**_
+_**최종 수정: 2024-07-25**_
 
 - 기존의 방 관련 리스트 API들의 DTO 네이밍이 `roomInfo` -> `rooms`로 수정되었습니다.
 - 기존의 방 상세정보 API의 DTO 네이밍이 `roomInfo` -> `roomResponse`로 수정되었습니다.
@@ -9,7 +9,6 @@ _**최종 수정: 2024-07-24**_
 <br>
 
 - 기존의 리뷰어/리뷰이 API의 DTO 네이밍이 `reviewInfo` -> `matchResultResponses`로 수정되었습니다.
-- 기존의 리뷰어/리뷰이 API의 DTO 필드`isReviewed`의 타입이 `boolean` -> `enum status(STRING)`로 관리됩니다.
 
 <br>
 
@@ -336,19 +335,19 @@ header {
 	    "userId" : 1,
 	    "username" : "youngsu5582",
 	    "link" : "https://github.com/youngsu5582/java-racing/comment/4",
-	     "isReviewed" : "COMPLETE"
+	     "isReviewed" : true
 	}, 
 	{
 	    "userId" : 2,
 	    "username" : "youngsu5583",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
-	    "isReviewed" : "INCOMPLETE"
+	    "isReviewed" : false
 	},
 	{
 	    "userId" : 3,
 	    "username" : "youngsu5584",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/4",
-	    "isReviewed" : "INCOMPLETE"
+	    "isReviewed" : false
 	}
     ]
 }
@@ -386,18 +385,18 @@ header {
 	    "userId" : 1,
 	    "username" : "youngsu5582",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/7",
-	     "isReviewed" : "COMPLETE"
+	     "isReviewed" : true
 	}, 
 	{
 	    "userId" : 2,
 	    "username" : "youngsu5583",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/12",
-	    "isReviewed" : "INCOMPLETE"
+	    "isReviewed" : false
 	{
 	    "userId" : 3,
 	    "username" : "youngsu5584",
 	    "link" : "https://github.com/youngsu5582/java-racing/pull/23",
-	    "isReviewed" : "INCOMPLETE"
+	    "isReviewed" : false
 	}
     ]
 }
