@@ -223,7 +223,7 @@ storybook 코드 변경 시 자동으로 배포를 하여 리뷰 시 최신 스�
 ### CD 과정
 
 1. `Main` 브랜치에 push 되었을 때 동작한다.
-    * 현재 `be_deploy` 브랜치에서 임시 동작한다.
+    * 현재 `be_dev_deploy` 브랜치에서 임시 동작한다.
 2. Github 에서 발생한 Hook 을 AWS CodePipeline 이 감지한다.
 3. AWS CodeBuild 를 통해 해당 브랜치에 push 된 최신 코드를 빌드한다.
 4. 빌드된 파일들을 AWS S3 에 저장한다.
