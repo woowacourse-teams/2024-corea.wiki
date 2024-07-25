@@ -7,7 +7,7 @@
 
 # 개요
 
-![CD_diagram_team_corea_draft](https://github.com/user-attachments/assets/7db666e1-f3a6-4668-9b71-376d98f74741)
+![CI_CD_diagram_team_corea](https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7)
 
 
 # 백엔드 CI 흐름
