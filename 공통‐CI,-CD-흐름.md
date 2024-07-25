@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7></p>
+<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7 width="50%" height="50%"></p>
 
 <br>
 
@@ -219,6 +219,8 @@ storybook 코드 변경 시 자동으로 배포를 하여 리뷰 시 최신 스�
 <br>
 
 ## 백엔드 CD 흐름
+
+<p align="center"><img src = https://github.com/user-attachments/assets/19cefacd-e324-4e70-b0f2-e1d61eb29feb width="50%" height="50%"></p>
 
 ### CD 과정
 
