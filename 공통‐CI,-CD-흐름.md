@@ -214,7 +214,9 @@ jobs:
           workingDir: frontend
           projectToken: ${{ secrets.STORY_BOOK_TOKEN }}
 ```
-storybook 코드 변경 시 자동으로 배포를 하여 리뷰 시 최신 스토리북을 보며 컴포넌트 단위로 확인
+<br>
+
+storybook 코드 변경 시 자동으로 배포하여 리뷰 시 최신 스토리북을 보며 컴포넌트 단위로 확인
 
 <br>
 
