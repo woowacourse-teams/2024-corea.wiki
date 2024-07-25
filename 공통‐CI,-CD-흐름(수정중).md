@@ -167,3 +167,9 @@ jobs:
 ## CD 과정
 
 1. `Main` 브랜치에 push 되었을 때 동작한다.
+    * 현재 `test_deploy` 브랜치에서 임시 동작한다.
+2. Github 에서 발생한 Hook 을 AWS CodePipeline 이 감지한다.
+3. AWS CodeBuild 를 통해 해당 브랜치에 push 된 최신 코드를 빌드한다.
+4. 빌드된 파일들을 AWS S3 에 보관한다.
+5. 빌드된 파일을 cloudfront 에 연결되어 있는 S3 버킷으로 옮겨준다.
+6. AWS Lambda 를 통해 cloudfront 에 invalid cache 를 적용한다.
