@@ -1,7 +1,7 @@
 
 <br>
 
-<p align="center"><img src =https://github.com/user-attachments/assets/5e4b3054-8b2c-418d-ae3c-7291f1975387></p>
+<p align="center"><img src="https://github.com/user-attachments/assets/f7aafc1a-2d64-48a5-9dba-54a6b6ada4db" width="70%" height="70%"></p>
 
 <br>
 
@@ -77,6 +77,8 @@
 - manager
 - recruitmentDeadline
 - reviewDeadline
+- classification
+- status
 
 <br>
 
@@ -94,7 +96,9 @@
 	maximumParticipantSize: 20,
 	managerId: 1,
 	recruitmentDeadline: "2024-07-30T15:00",
-	reviewDeadline: "2024-08-10T23:59"
+	reviewDeadline: "2024-08-10T23:59",
+        classification: "be", 
+        status: "OPENED"
 }
 ```
 
@@ -106,10 +110,10 @@
 
 - id
 - roomId
-- fromMember
-- toMember
+- reviewer
+- reviewee
 - prLink
-- isReviewed
+- reviewStatus
 
 <br>
 
