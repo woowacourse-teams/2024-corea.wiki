@@ -12,7 +12,7 @@
 
 <br>
 
-<p align="center"><img src = https://github.com/user-attachments/assets/02edb47f-0945-4fcd-aa97-878fde1789b7 width="70%" height="70%"></p>
+![CD_diagram_team_corea_3rd_demo](https://github.com/user-attachments/assets/4a214e8d-ea47-4cc7-93fd-6d10d212fe8f)
 
 <br>
 
