@@ -28,6 +28,8 @@
 
 [회고](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 
+[로깅, 모니터링](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%B0%B1%EC%97%94%EB%93%9C%E2%80%90%EB%A1%9C%EA%B9%85,-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
+
 <br>
 
 ## 프론트엔드
