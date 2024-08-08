@@ -44,7 +44,7 @@
 
 [테스트 전략](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%A0%84%EB%9E%B5)
 
-[모니터링&에러 트래킹](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81&%EC%97%90%EB%9F%AC-%ED%8A%B8%EB%9E%98%ED%82%B9)
+[모니터링, 에러 트래킹](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%E2%80%90%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81&%EC%97%90%EB%9F%AC-%ED%8A%B8%EB%9E%98%ED%82%B9)
 
 <br>
 
