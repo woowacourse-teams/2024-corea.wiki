@@ -34,10 +34,6 @@
 
 [로깅, 모니터링](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%B0%B1%EC%97%94%EB%93%9C%E2%80%90%EB%A1%9C%EA%B9%85,-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81)
 
-[도메인 & ERD](https://github.com/woowacourse-teams/2024-corea/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-&-ERD)
-
-[API 명세서](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90API-%EB%AA%85%EC%84%B8)
-
 <br>
 
 ## 프론트엔드
