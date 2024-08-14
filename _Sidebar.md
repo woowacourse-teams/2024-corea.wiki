@@ -6,6 +6,8 @@
 
 [팀의 문화/원칙](https://github.com/woowacourse-teams/2024-corea/wiki/%EA%B3%B5%ED%86%B5%E2%80%90%ED%8C%80%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%9B%90%EC%B9%99)
 
+[팀원 익명 우체통](https://github.com/woowacourse-teams/2024-corea/wiki/%ED%8C%80%EC%9B%90-%EC%9D%B5%EB%AA%85-%EC%9A%B0%EC%B2%B4%ED%86%B5)
+
 <br>
 
 ## 공통
